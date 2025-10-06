@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Hello World",
+    "body": "This is my first test post",
+    "userId": 1
+  },
+  {
+    "title": "Another Post",
+    "body": "Testing API with data-driven JSON",
+    "userId": 2
+  }
+]
